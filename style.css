@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f3f5f1;
+    color: #273b35;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.65;
+}
+
+header {
+    padding: 3rem max(5%, 1rem);
+    background: #214d40;
+    color: #ffffff;
+}
+
+header p,
+header h1 {
+    max-width: 65rem;
+    margin: 0 auto 1rem;
+}
+
+h1,
+h2 {
+    line-height: 1.25;
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+}
+
+h2 {
+    margin-top: 0;
+    color: #214d40;
+    font-size: 1.4rem;
+}
+
+.identificacao {
+    color: #d9e9b8;
+}
+
+main {
+    width: min(90%, 65rem);
+    margin: 2rem auto;
+}
+
+.inicio,
+article {
+    padding: 1.5rem;
+    border: 1px solid #c3d4bf;
+    border-radius: 0.75rem;
+    background: #ffffff;
+}
+
+.inicio {
+    margin-bottom: 1.5rem;
+    border-top: 4px solid #7c9f78;
+}
+
+.ferramentas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+button {
+    padding: 0.8rem 1.25rem;
+    border: 1px solid #214d40;
+    border-radius: 0.4rem;
+    background: #214d40;
+    color: #ffffff;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #15382d;
+}
+
+a {
+    color: #255d49;
+    text-underline-offset: 0.2em;
+}
+
+a:hover {
+    color: #15382d;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #8fba52;
+    outline-offset: 4px;
+}
+
+footer {
+    padding: 1.5rem;
+    background: #193b32;
+    color: #ffffff;
+    text-align: center;
+}
+
+.campo-esboco,
+.resultado-esboco {
+    margin: 0.75rem 0;
+    padding: 0.75rem;
+    border: 1px dashed #78917d;
+    border-radius: 0.3rem;
+}
+
+.resultado-esboco {
+    background: #eaf0e7;
+}
+
+.acao-esboco {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border: 1px solid #214d40;
+    border-radius: 0.3rem;
+}
+
+@media (max-width: 42rem) {
+    .ferramentas {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    header {
+        padding: 2rem 5%;
+    }
+}
