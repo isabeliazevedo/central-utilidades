@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Central de Utilidades</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <p class="identificacao">Isabeli Azevedo · Programação Web I</p>
+            <h1>Central de Utilidades</h1>
+            <p>Ferramentas para calcular descontos, parcelas, investimentos e a divisão de despesas do cotidiano.</p>
+        </header>
+        <main>
+            <section class="inicio" aria-labelledby="como-usar">
+                <h2 id="como-usar">Escolha o que deseja calcular</h2>
+                <p>Abra o menu, escolha uma ferramenta e informe os valores nas janelas de diálogo. Use vírgula ou ponto para os decimais, sem separador de milhar. Para interromper uma operação, clique em Cancelar.</p>
+                <button type="button" onclick="iniciarCentral()">Abrir menu de ferramentas</button>
+            </section>
+            <section class="ferramentas" aria-label="Ferramentas disponíveis">
+                <article>
+                    <h2>Calculadora de descontos</h2>
+                    <p>Confira quanto você economiza e o preço final de um produto.</p>
+                </article>
+                <article>
+                    <h2>Calculadora de parcelas</h2>
+                    <p>Divida o valor de uma compra em parcelas sem juros.</p>
+                </article>
+                <article>
+                    <h2>Simulador de investimentos</h2>
+                    <p>Calcule o saldo com rendimento mensal e aportes ao final de cada mês.</p>
+                </article>
+                <article>
+                    <h2>Divisor de despesas</h2>
+                    <p>Some suas despesas e descubra o valor da divisão por pessoa.</p>
+                </article>
+            </section>
+            <p><a href="esboco.html">Ver esboço das quatro interfaces</a></p>
+            <noscript>Ative o JavaScript do navegador para executar as ferramentas.</noscript>
+        </main>
+        <footer>
+            <p>Projeto Integrador · Etapa 1 — Fundamentos de JavaScript</p>
+        </footer>
+    </body>
+</html>
