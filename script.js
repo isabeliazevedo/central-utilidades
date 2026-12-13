@@ -106,22 +106,74 @@ function dividirDespesas(total, pessoas) {
     return total / pessoas;
 }
 
-function executarDespesas() {
-    let total = 0;
-    let despesa;
+function lerDescricao() {
     do {
-        despesa = lerNumero("Informe o valor de uma despesa. Digite 0 para encerrar.", 0);
-        if (despesa === null) return;
-        total += despesa;
-        if (!Number.isFinite(total)) {
+        const entrada = prompt("Qual é a descrição da despesa?");
+        if (entrada === null) return null;
+        const descricao = entrada.trim();
+        if (descricao.length > 0) {
+            return descricao;
+        }
+        alert("Informe uma descrição para identificar a despesa.");
+    } while (true);
+}
+
+function desejaAdicionarDespesa() {
+    do {
+        const entrada = prompt("Deseja adicionar outra despesa? Digite S para sim ou N para não.");
+        if (entrada === null) return null;
+        const resposta = entrada.trim().toLowerCase();
+        if (resposta === "s" || resposta === "sim") return true;
+        if (resposta === "n" || resposta === "não" || resposta === "nao") return false;
+        alert("Resposta inválida. Digite S ou N.");
+    } while (true);
+}
+
+function calcularTotalDespesas(despesas) {
+    let total = 0;
+    for (const despesa of despesas) {
+        total += despesa.valor;
+    }
+    return total;
+}
+
+function detalharDespesas(despesas) {
+    let detalhes = "";
+    for (let indice = 0; indice < despesas.length; indice++) {
+        const despesa = despesas[indice];
+        detalhes += (indice + 1) + ". " + despesa.descricao + " — " + moeda(despesa.valor) + "\n";
+    }
+    return detalhes;
+}
+
+function executarDespesas() {
+    const despesas = [];
+    let continuar;
+    do {
+        const descricao = lerDescricao();
+        if (descricao === null) return;
+        // Uma despesa precisa ter valor positivo.
+        let valor;
+        do {
+            valor = lerNumero("Qual é o valor de " + descricao + "? Informe um valor maior que zero.", 0);
+            if (valor === null) return;
+            if (valor === 0) alert("A despesa deve ter valor maior que zero.");
+        } while (valor === 0);
+        despesas.push({ descricao: descricao, valor: valor });
+
+        if (!Number.isFinite(calcularTotalDespesas(despesas))) {
             alert("O total ultrapassou o limite numérico. Reinicie com valores menores.");
             return;
         }
-    } while (despesa !== 0);
+        continuar = desejaAdicionarDespesa();
+        if (continuar === null) return;
+    } while (continuar);
 
     const pessoas = lerNumero("Quantas pessoas participarão da divisão? Informe um inteiro maior que zero.", 1, Number.MAX_SAFE_INTEGER, true);
     if (pessoas === null) return;
-    alert("Divisor de despesas\n\nTotal das despesas: " + moeda(total)
+    const total = calcularTotalDespesas(despesas);
+    alert("Divisor de despesas\n\nDespesas cadastradas\n" + detalharDespesas(despesas)
+        + "\nTotal das despesas: " + moeda(total)
         + "\nQuantidade de pessoas: " + pessoas
         + "\nValor por pessoa: " + moeda(dividirDespesas(total, pessoas)));
 }
