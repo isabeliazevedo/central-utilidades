@@ -4,8 +4,8 @@
 
 body {
     margin: 0;
-    background: #f3f5f1;
-    color: #273b35;
+    background: #f7f3fc;
+    color: #352547;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 1rem;
     line-height: 1.65;
@@ -13,7 +13,7 @@ body {
 
 header {
     padding: 3rem max(5%, 1rem);
-    background: #214d40;
+    background: #64368c;
     color: #ffffff;
 }
 
@@ -35,12 +35,12 @@ h1 {
 
 h2 {
     margin-top: 0;
-    color: #214d40;
+    color: #64368c;
     font-size: 1.4rem;
 }
 
 .identificacao {
-    color: #d9e9b8;
+    color: #ead9ff;
 }
 
 main {
@@ -51,14 +51,14 @@ main {
 .inicio,
 article {
     padding: 1.5rem;
-    border: 1px solid #c3d4bf;
+    border: 1px solid #d9c5ea;
     border-radius: 0.75rem;
     background: #ffffff;
 }
 
 .inicio {
     margin-bottom: 1.5rem;
-    border-top: 4px solid #7c9f78;
+    border-top: 4px solid #ac7dd0;
 }
 
 .ferramentas {
@@ -69,9 +69,9 @@ article {
 
 button {
     padding: 0.8rem 1.25rem;
-    border: 1px solid #214d40;
+    border: 1px solid #64368c;
     border-radius: 0.4rem;
-    background: #214d40;
+    background: #64368c;
     color: #ffffff;
     font: inherit;
     font-weight: bold;
@@ -79,27 +79,27 @@ button {
 }
 
 button:hover {
-    background: #15382d;
+    background: #452064;
 }
 
 a {
-    color: #255d49;
+    color: #703b9b;
     text-underline-offset: 0.2em;
 }
 
 a:hover {
-    color: #15382d;
+    color: #452064;
 }
 
 button:focus-visible,
 a:focus-visible {
-    outline: 3px solid #8fba52;
+    outline: 3px solid #a85bd1;
     outline-offset: 4px;
 }
 
 footer {
     padding: 1.5rem;
-    background: #193b32;
+    background: #39204f;
     color: #ffffff;
     text-align: center;
 }
@@ -108,18 +108,18 @@ footer {
 .resultado-esboco {
     margin: 0.75rem 0;
     padding: 0.75rem;
-    border: 1px dashed #78917d;
+    border: 1px dashed #9876b2;
     border-radius: 0.3rem;
 }
 
 .resultado-esboco {
-    background: #eaf0e7;
+    background: #eee3f8;
 }
 
 .acao-esboco {
     display: inline-block;
     padding: 0.5rem 1rem;
-    border: 1px solid #214d40;
+    border: 1px solid #64368c;
     border-radius: 0.3rem;
 }
 
